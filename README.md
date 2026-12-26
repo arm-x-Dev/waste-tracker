@@ -90,8 +90,7 @@ The project follows the **MVVM** pattern to ensure a clean separation of concern
 ---
 
 ## Developed By
-**Alok Muranal**  
-*USN: 2KE22EC006*  
+**Alok Muranal**   
 **KLE Institute of Technology, Hubli**  
 *8th-Semester Internship Project*
 
